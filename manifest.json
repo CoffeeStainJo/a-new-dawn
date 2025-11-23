@@ -1,0 +1,22 @@
+{
+    "name": "ANewDawn",
+    "short_name": "EveScale",
+    "description": "A simple weight tracker.",
+    "start_url": "/a-new-dawn/",
+    "scope": "/a-new-dawn/",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#0f172a",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
